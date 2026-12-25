@@ -168,7 +168,6 @@ AudioSrc/TAT/*.wsettings
 GenerateProjectFiles.bat
 
 # Content handled outside of git
-Content/
 ArtSrc/
 /AudioSrc/*
 !/AudioSrc/TAT/
